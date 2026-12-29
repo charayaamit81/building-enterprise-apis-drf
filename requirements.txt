@@ -1,0 +1,13 @@
+Django==5.2.20
+djangorestframework==3.18.3
+djangorestframework-simplejwt==5.5.1
+django-filter==26.2
+drf-spectacular==0.30.0
+django-cors-headers==4.9.0
+PyJWT==2.15.1
+PyOTP==2.10.0
+qrcode[pil]==8.3.1
+pillow==12.3.0
+pandas==3.1.2
+openpyxl==3.1.5
+# Production only (Chapter 13): psycopg2-binary==2.9.12, gunicorn==26.0.0
